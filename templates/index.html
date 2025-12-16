@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic AI Loan System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 800px;
+            background: #fff;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1a237e 0%, #3949ab 100%);
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header p {
+            opacity: 0.9;
+            font-size: 0.95rem;
+        }
+
+        .status-bar {
+            background: #f5f5f5;
+            padding: 15px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .stage-indicator {
+            display: flex;
+            gap: 8px;
+        }
+
+        .stage-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #e0e0e0;
+            transition: all 0.3s;
+        }
+
+        .stage-dot.active {
+            background: #4caf50;
+            box-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
+        }
+
+        .stage-dot.current {
+            background: #2196f3;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .chat-container {
+            height: 400px;
+            overflow-y: auto;
+            padding: 20px;
+            background: #fafafa;
+        }
+
+        .message {
+            margin-bottom: 15px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .message.user {
+            align-items: flex-end;
+        }
+
+        .message.assistant {
+            align-items: flex-start;
+        }
+
+        .message-bubble {
+            max-width: 75%;
+            padding: 12px 18px;
+            border-radius: 18px;
+            line-height: 1.5;
+            word-wrap: break-word;
+        }
+
+        .message.user .message-bubble {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-bottom-right-radius: 4px;
+        }
+
+        .message.assistant .message-bubble {
+            background: white;
+            color: #333;
+            border: 1px solid #e0e0e0;
+            border-bottom-left-radius: 4px;
+        }
+
+        .typing-indicator {
+            display: none;
+            padding: 15px;
+        }
+
+        .typing-indicator.show {
+            display: flex;
+        }
+
+        .typing-dots {
+            display: flex;
+            gap: 5px;
+        }
+
+        .typing-dots span {
+            width: 8px;
+            height: 8px;
+            background: #999;
+            border-radius: 50%;
+            animation: typing 1.4s infinite;
+        }
+
+        .typing-dots span:nth-child(2) { animation-delay: 0.2s; }
+        .typing-dots span:nth-child(3) { animation-delay: 0.4s; }
+
+        @keyframes typing {
+            0%, 60%, 100% { transform: translateY(0); }
+            30% { transform: translateY(-10px); }
+        }
+
+        .input-area {
+            padding: 20px;
+            background: white;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .input-row {
+            display: flex;
+            gap: 10px;
+        }
+
+        #messageInput {
+            flex: 1;
+            padding: 15px 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 30px;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        #messageInput:focus {
+            border-color: #667eea;
+        }
+
+        .btn {
+            padding: 15px 25px;
+            border: none;
+            border-radius: 30px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        .documents-panel {
+            display: none;
+            padding: 15px 20px;
+            background: #fff3e0;
+            border-top: 1px solid #ffcc80;
+        }
+
+        .documents-panel.show {
+            display: block;
+        }
+
+        .documents-panel h4 {
+            margin-bottom: 10px;
+            color: #e65100;
+        }
+
+        .doc-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .doc-btn {
+            padding: 10px 15px;
+            border: 2px dashed #ffcc80;
+            background: white;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .doc-btn:hover {
+            border-color: #ff9800;
+            background: #fff8e1;
+        }
+
+        .doc-btn.uploaded {
+            border-style: solid;
+            border-color: #4caf50;
+            background: #e8f5e9;
+        }
+
+        .doc-btn.uploaded::after {
+            content: '✓';
+            color: #4caf50;
+            font-weight: bold;
+        }
+
+        /* Modal Popup for Loan Approval */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.7);
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .modal-overlay.show {
+            display: flex;
+            animation: fadeIn 0.3s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            animation: slideUp 0.4s;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .modal-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+        }
+
+        .modal-icon.success {
+            background: linear-gradient(135deg, #4caf50 0%, #8bc34a 100%);
+            color: white;
+        }
+
+        .modal-icon.rejected {
+            background: linear-gradient(135deg, #f44336 0%, #ff5722 100%);
+            color: white;
+        }
+
+        .modal h2 {
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .modal p {
+            color: #666;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .loan-details {
+            background: #f5f5f5;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .loan-details .row {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .loan-details .row:last-child {
+            border-bottom: none;
+        }
+
+        .loan-details .label {
+            color: #666;
+        }
+
+        .loan-details .value {
+            font-weight: 600;
+            color: #333;
+        }
+
+        .confetti {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            pointer-events: none;
+            z-index: 1001;
+        }
+
+        .session-info {
+            font-size: 0.8rem;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏦 Agentic AI Loan System</h1>
+            <p>Powered by ChatGPT | Instant Loan Processing</p>
+        </div>
+
+        <div class="status-bar">
+            <div class="stage-indicator">
+                <div class="stage-dot" id="stage-1" title="Personal Info"></div>
+                <div class="stage-dot" id="stage-2" title="Financial Details"></div>
+                <div class="stage-dot" id="stage-3" title="Documents"></div>
+                <div class="stage-dot" id="stage-4" title="Verification"></div>
+                <div class="stage-dot" id="stage-5" title="CIBIL Check"></div>
+                <div class="stage-dot" id="stage-6" title="Decision"></div>
+            </div>
+            <div class="session-info">
+                Session: <span id="sessionDisplay">New Session</span>
+            </div>
+        </div>
+
+        <div class="chat-container" id="chatContainer">
+            <div class="message assistant">
+                <div class="message-bubble">
+                    👋 Welcome to the Agentic AI Loan System! I'm your personal loan assistant powered by AI.
+                    <br><br>
+                    Would you like to apply for a personal loan today? Just say "Yes" or tell me about your loan needs!
+                </div>
+            </div>
+        </div>
+
+        <div class="typing-indicator" id="typingIndicator">
+            <div class="typing-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <div class="documents-panel" id="documentsPanel">
+            <h4>📄 Please upload the following documents:</h4>
+            <div class="doc-buttons" id="docButtons">
+                <button class="doc-btn" data-doc="pan_card" onclick="uploadDocument('pan_card')">
+                    🪪 PAN Card
+                </button>
+                <button class="doc-btn" data-doc="aadhar_card" onclick="uploadDocument('aadhar_card')">
+                    🆔 Aadhar Card
+                </button>
+                <button class="doc-btn" data-doc="income_proof" onclick="uploadDocument('income_proof')">
+                    💰 Income Proof
+                </button>
+                <button class="doc-btn" data-doc="bank_statement" onclick="uploadDocument('bank_statement')">
+                    🏦 Bank Statement
+                </button>
+            </div>
+        </div>
+
+        <!-- Fast-Track Document Panel (only income proof) -->
+        <div class="documents-panel fast-track" id="fastTrackPanel" style="display: none; background: #e8f5e9; border-top: 1px solid #81c784;">
+            <h4>🚀 FAST-TRACK: Only income proof needed!</h4>
+            <div class="doc-buttons">
+                <button class="doc-btn" data-doc="income_proof" onclick="uploadDocument('income_proof')">
+                    💰 Income Proof
+                </button>
+            </div>
+        </div>
+
+        <!-- Test Bypass Button -->
+        <div style="padding: 10px 20px; background: #fff3e0; border-top: 1px solid #ffcc80; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+            <div>
+                <button class="btn" style="background: #ff9800; color: white; font-size: 0.8rem; padding: 8px 15px;" onclick="testBypass()">
+                    ⚡ TEST: Bypass & Fast-Track Approve
+                </button>
+                <span style="font-size: 0.75rem; color: #666; margin-left: 10px;">For testing only</span>
+            </div>
+            <button class="btn" style="background: #2196f3; color: white; font-size: 0.8rem; padding: 8px 15px;" onclick="newSession()">
+                🔄 New Session
+            </button>
+        </div>
+
+        <div class="input-area">
+            <div class="input-row">
+                <input type="text" id="messageInput" placeholder="Type your message..." onkeypress="handleKeyPress(event)">
+                <button class="btn btn-primary" onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loan Approval Modal -->
+    <div class="modal-overlay" id="approvalModal">
+        <div class="modal">
+            <div class="modal-icon success" id="modalIcon">🎉</div>
+            <h2 id="modalTitle">Congratulations!</h2>
+            <p id="modalMessage">Your loan has been approved!</p>
+            <div class="loan-details" id="loanDetails">
+                <div class="row">
+                    <span class="label">Loan Amount</span>
+                    <span class="value" id="detailAmount">-</span>
+                </div>
+                <div class="row">
+                    <span class="label">Interest Rate</span>
+                    <span class="value" id="detailRate">-</span>
+                </div>
+                <div class="row">
+                    <span class="label">Tenure</span>
+                    <span class="value" id="detailTenure">-</span>
+                </div>
+                <div class="row">
+                    <span class="label">Monthly EMI</span>
+                    <span class="value" id="detailEMI">-</span>
+                </div>
+                <div class="row">
+                    <span class="label">CIBIL Score</span>
+                    <span class="value" id="detailCIBIL">-</span>
+                </div>
+            </div>
+            <button class="btn btn-primary" onclick="downloadLetter()">📥 Download Sanction Letter</button>
+            <button class="btn btn-secondary" onclick="closeModal()" style="margin-left: 10px;">Close</button>
+        </div>
+    </div>
+
+    <canvas class="confetti" id="confettiCanvas"></canvas>
+
+    <script>
+        // State management
+        let sessionId = localStorage.getItem('loan_session_id') || null;
+        let currentStage = 'greeting';
+        let uploadedDocuments = [];
+
+        // Initialize session
+        async function initSession() {
+            if (!sessionId) {
+                sessionId = crypto.randomUUID();
+                localStorage.setItem('loan_session_id', sessionId);
+            }
+            document.getElementById('sessionDisplay').textContent = sessionId.substring(0, 8) + '...';
+        }
+
+        // Update stage indicators
+        function updateStageIndicators(stage) {
+            const stageMap = {
+                'greeting': 0,
+                'collecting': 1,
+                'collect_details': 1,
+                'collect_name': 1,
+                'collect_income': 2,
+                'collect_employment': 2,
+                'collect_loan_details': 2,
+                'documents': 3,
+                'collect_documents': 3,
+                'verification': 4,
+                'cibil_check': 5,
+                'underwriting': 5,
+                'sanction': 6,
+                'completed': 6,
+                'rejected': 6
+            };
+
+            const currentIndex = stageMap[stage] || 0;
+            
+            // Show document panel when in documents stage
+            if (stage === 'documents' || stage === 'collect_documents') {
+                document.getElementById('documentsPanel').classList.add('show');
+            }
+            
+            for (let i = 1; i <= 6; i++) {
+                const dot = document.getElementById(`stage-${i}`);
+                dot.classList.remove('active', 'current');
+                
+                if (i < currentIndex + 1) {
+                    dot.classList.add('active');
+                } else if (i === currentIndex + 1) {
+                    dot.classList.add('current');
+                }
+            }
+        }
+
+        // Add message to chat
+        function addMessage(text, role) {
+            const container = document.getElementById('chatContainer');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${role}`;
+            
+            const bubble = document.createElement('div');
+            bubble.className = 'message-bubble';
+            bubble.innerHTML = text.replace(/\n/g, '<br>');
+            
+            messageDiv.appendChild(bubble);
+            container.appendChild(messageDiv);
+            container.scrollTop = container.scrollHeight;
+        }
+
+        // Show/hide typing indicator
+        function setTyping(show) {
+            document.getElementById('typingIndicator').classList.toggle('show', show);
+        }
+
+        // Send message to backend
+        async function sendMessage() {
+            const input = document.getElementById('messageInput');
+            const message = input.value.trim();
+            
+            if (!message) return;
+            
+            input.value = '';
+            addMessage(message, 'user');
+            setTyping(true);
+
+            try {
+                const response = await fetch('/api/chat', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        session_id: sessionId,
+                        message: message
+                    })
+                });
+
+                const data = await response.json();
+                setTyping(false);
+
+                if (data.error) {
+                    addMessage('Sorry, there was an error processing your request.', 'assistant');
+                    return;
+                }
+
+                // Update session ID if returned
+                if (data.session_id) {
+                    sessionId = data.session_id;
+                    localStorage.setItem('loan_session_id', sessionId);
+                    document.getElementById('sessionDisplay').textContent = sessionId.substring(0, 8) + '...';
+                }
+
+                // Add assistant response
+                const responseText = data.response?.text || 'I received your message.';
+                addMessage(responseText, 'assistant');
+
+                // Update stage
+                if (data.stage) {
+                    currentStage = data.stage;
+                    updateStageIndicators(currentStage);
+                }
+
+                // Show documents panel if needed based on action
+                if (data.action === 'request_documents_fast_track' || data.action === 'request_documents') {
+                    showDocumentPanel(data.action);
+                } else if (currentStage === 'collect_documents' || currentStage === 'documents') {
+                    document.getElementById('documentsPanel').classList.add('show');
+                }
+
+                // Check for loan approval
+                if (data.loan_approved && data.sanction_details) {
+                    showApprovalPopup(data.sanction_details);
+                }
+
+                // Check for rejection
+                if (data.sanction_details && data.sanction_details.status === 'rejected') {
+                    showRejectionPopup(data.sanction_details);
+                }
+
+            } catch (error) {
+                setTyping(false);
+                addMessage('Connection error. Please try again.', 'assistant');
+                console.error('Chat error:', error);
+            }
+        }
+
+        // Handle Enter key
+        function handleKeyPress(event) {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        }
+
+        // Upload document
+        async function uploadDocument(docType) {
+            const btn = document.querySelector(`[data-doc="${docType}"]`);
+            
+            try {
+                const response = await fetch('/api/document/upload', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        session_id: sessionId,
+                        document_type: docType
+                    })
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    // Mark button as uploaded (all matching buttons)
+                    document.querySelectorAll(`[data-doc="${docType}"]`).forEach(b => b.classList.add('uploaded'));
+                    uploadedDocuments = data.documents;
+
+                    // Check if workflow was triggered automatically
+                    if (data.workflow_triggered) {
+                        document.getElementById('documentsPanel').classList.remove('show');
+                        document.getElementById('fastTrackPanel').style.display = 'none';
+                        
+                        // Show the workflow message
+                        if (data.message) {
+                            addMessage(data.message, 'assistant');
+                        }
+                        
+                        // Update stage
+                        if (data.stage) {
+                            currentStage = data.stage;
+                            updateStageIndicators(currentStage);
+                        }
+                        
+                        // Check for loan approval/rejection
+                        if (data.loan_approved && data.sanction_details) {
+                            setTimeout(() => showApprovalPopup(data.sanction_details), 1000);
+                        } else if (data.stage === 'rejected') {
+                            setTimeout(() => showRejectionPopup(data.sanction_details || data.workflow_result), 1000);
+                        }
+                    } else if (data.complete) {
+                        addMessage('All documents uploaded! Processing your application...', 'assistant');
+                        document.getElementById('documentsPanel').classList.remove('show');
+                        document.getElementById('fastTrackPanel').style.display = 'none';
+                    } else {
+                        // Still waiting for more documents
+                        const remaining = data.missing.length;
+                        const isFastTrack = data.fast_track;
+                        if (isFastTrack && remaining === 0) {
+                            addMessage(`✅ ${docType.replace('_', ' ')} uploaded! Processing fast-track approval...`, 'assistant');
+                        } else {
+                            addMessage(`✅ ${docType.replace('_', ' ')} uploaded! ${remaining} document(s) remaining.`, 'assistant');
+                        }
+                    }
+                } else {
+                    addMessage('Error uploading document. Please try again.', 'assistant');
+                }
+            } catch (error) {
+                console.error('Upload error:', error);
+                addMessage('Error uploading document. Please try again.', 'assistant');
+            }
+        }
+
+        // Process application step
+        async function processApplication(action) {
+            setTyping(true);
+
+            try {
+                const response = await fetch('/api/application/process', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        session_id: sessionId,
+                        action: action
+                    })
+                });
+
+                const data = await response.json();
+                setTyping(false);
+
+                if (data.stage) {
+                    currentStage = data.stage;
+                    updateStageIndicators(currentStage);
+                }
+
+                // Check results and continue workflow
+                if (data.action_result) {
+                    const result = data.action_result;
+                    
+                    if (result.status === 'verified' && action === 'verify') {
+                        addMessage('✅ Documents verified successfully! Now checking your credit score...', 'assistant');
+                        setTimeout(() => processApplication('cibil_check'), 1500);
+                    } else if (result.eligible && action === 'cibil_check') {
+                        addMessage(`✅ Credit check passed! CIBIL Score: ${result.cibil_score}. Processing your loan sanction...`, 'assistant');
+                        setTimeout(() => processApplication('sanction'), 1500);
+                    } else if (!result.eligible && action === 'cibil_check') {
+                        showRejectionPopup(result);
+                    }
+                }
+
+                // Check for final result
+                const app = data.application;
+                if (app && app.sanction_result) {
+                    if (app.sanction_result.status === 'approved') {
+                        showApprovalPopup(app.sanction_result);
+                    } else if (app.sanction_result.status === 'rejected') {
+                        showRejectionPopup(app.sanction_result);
+                    }
+                }
+
+            } catch (error) {
+                setTyping(false);
+                console.error('Process error:', error);
+            }
+        }
+
+        // Show approval popup
+        function showApprovalPopup(details) {
+            const modal = document.getElementById('approvalModal');
+            const icon = document.getElementById('modalIcon');
+            const title = document.getElementById('modalTitle');
+            const message = document.getElementById('modalMessage');
+
+            icon.textContent = '🎉';
+            icon.className = 'modal-icon success';
+            title.textContent = 'Congratulations!';
+            message.textContent = 'Your loan has been approved! Here are your loan details:';
+
+            // Update details
+            const loanDetails = details.loan_details || details;
+            document.getElementById('detailAmount').textContent = '₹' + (loanDetails.amount || 0).toLocaleString('en-IN');
+            document.getElementById('detailRate').textContent = (loanDetails.interest_rate || 12) + '% p.a.';
+            document.getElementById('detailTenure').textContent = (loanDetails.tenure || 36) + ' months';
+            document.getElementById('detailEMI').textContent = '₹' + (loanDetails.emi || 0).toLocaleString('en-IN');
+            document.getElementById('detailCIBIL').textContent = details.cibil_score || '-';
+
+            document.getElementById('loanDetails').style.display = 'block';
+            modal.classList.add('show');
+
+            // Trigger confetti
+            launchConfetti();
+        }
+
+        // Show rejection popup
+        function showRejectionPopup(details) {
+            const modal = document.getElementById('approvalModal');
+            const icon = document.getElementById('modalIcon');
+            const title = document.getElementById('modalTitle');
+            const message = document.getElementById('modalMessage');
+
+            icon.textContent = '😔';
+            icon.className = 'modal-icon rejected';
+            title.textContent = 'Application Not Approved';
+            
+            let msg = details.rejection_reason || 'Unfortunately, your loan application could not be approved at this time.';
+            if (details.suggestions && details.suggestions.length > 0) {
+                msg += '\n\nSuggestions:\n• ' + details.suggestions.join('\n• ');
+            }
+            message.textContent = msg;
+
+            document.getElementById('loanDetails').style.display = 'none';
+            modal.classList.add('show');
+        }
+
+        // Close modal
+        function closeModal() {
+            document.getElementById('approvalModal').classList.remove('show');
+        }
+
+        // Download sanction letter
+        async function downloadLetter() {
+            try {
+                const response = await fetch(`/api/letter/download?session_id=${sessionId}`);
+                
+                if (response.ok) {
+                    const blob = await response.blob();
+                    const url = window.URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = `sanction_letter_${sessionId}.txt`;
+                    document.body.appendChild(a);
+                    a.click();
+                    a.remove();
+                    window.URL.revokeObjectURL(url);
+                } else {
+                    alert('Letter not available yet. Please try again later.');
+                }
+            } catch (error) {
+                console.error('Download error:', error);
+                alert('Failed to download letter.');
+            }
+        }
+
+        // Confetti animation
+        function launchConfetti() {
+            const canvas = document.getElementById('confettiCanvas');
+            const ctx = canvas.getContext('2d');
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+
+            const particles = [];
+            const colors = ['#ff0000', '#00ff00', '#0000ff', '#ffff00', '#ff00ff', '#00ffff', '#ffa500', '#800080'];
+
+            for (let i = 0; i < 150; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height - canvas.height,
+                    vx: (Math.random() - 0.5) * 10,
+                    vy: Math.random() * 3 + 2,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    size: Math.random() * 10 + 5,
+                    rotation: Math.random() * 360
+                });
+            }
+
+            let frame = 0;
+            function animate() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+                particles.forEach(p => {
+                    ctx.save();
+                    ctx.translate(p.x, p.y);
+                    ctx.rotate(p.rotation * Math.PI / 180);
+                    ctx.fillStyle = p.color;
+                    ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size / 2);
+                    ctx.restore();
+
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    p.vy += 0.1;
+                    p.rotation += 5;
+                });
+
+                frame++;
+                if (frame < 200) {
+                    requestAnimationFrame(animate);
+                } else {
+                    ctx.clearRect(0, 0, canvas.width, canvas.height);
+                }
+            }
+
+            animate();
+        }
+
+        // New session
+        function newSession() {
+            localStorage.removeItem('loan_session_id');
+            sessionId = null;
+            location.reload();
+        }
+
+        // Initialize on load
+        initSession();
+
+        // Test bypass function for fast-track testing
+        async function testBypass() {
+            if (!confirm('This will create a test application and trigger fast-track approval. Continue?')) {
+                return;
+            }
+            
+            setTyping(true);
+            addMessage('⚡ Triggering test bypass...', 'user');
+            
+            try {
+                const response = await fetch('/api/test/bypass', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        session_id: sessionId,
+                        name: 'Test User',
+                        email: 'test@example.com',
+                        phone: '9876543210',
+                        monthly_income: 100000,
+                        loan_amount: 5000,  // 5% of income - qualifies for fast-track
+                        employment_type: 'salaried',
+                        loan_purpose: 'personal'
+                    })
+                });
+                
+                const data = await response.json();
+                setTyping(false);
+                
+                if (data.success) {
+                    sessionId = data.session_id;
+                    localStorage.setItem('loan_session_id', sessionId);
+                    
+                    addMessage(data.workflow_response?.message || '✅ Test bypass completed!', 'assistant');
+                    
+                    if (data.loan_approved && data.sanction_details) {
+                        setTimeout(() => showApprovalPopup(data.sanction_details), 1000);
+                    }
+                    
+                    updateStageIndicators(data.stage);
+                } else {
+                    addMessage('❌ Bypass failed: ' + (data.error || 'Unknown error'), 'assistant');
+                }
+            } catch (error) {
+                setTyping(false);
+                addMessage('❌ Connection error during bypass.', 'assistant');
+                console.error('Bypass error:', error);
+            }
+        }
+
+        // Show appropriate document panel based on action
+        function showDocumentPanel(action) {
+            const regularPanel = document.getElementById('documentsPanel');
+            const fastTrackPanel = document.getElementById('fastTrackPanel');
+            
+            if (action === 'request_documents_fast_track') {
+                regularPanel.classList.remove('show');
+                fastTrackPanel.style.display = 'block';
+            } else if (action === 'request_documents') {
+                fastTrackPanel.style.display = 'none';
+                regularPanel.classList.add('show');
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+{
+  "name": "Agentic Loan Processing Workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "loan/process",
+        "httpMethod": "POST",
+        "responseMode": "lastNode",
+        "options": {
+          "rawBody": true
+        }
+      },
+      "id": "webhook-trigger",
+      "name": "Loan Request Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [250, 300],
+      "webhookId": "loan-process-webhook"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Parse incoming request and extract action\nconst body = $input.first().json.body || $input.first().json;\nconst action = body.action || 'full_process';\nconst requestId = body.request_id || 'unknown';\nconst payload = body.payload || body;\n\n// For development, skip signature validation\nconst devMode = true;\n\nreturn [{\n  json: {\n    request_id: requestId,\n    action: action,\n    payload: payload,\n    timestamp: new Date().toISOString(),\n    signature_valid: true,\n    dev_mode: devMode\n  }\n}];"
+      },
+      "id": "parse-request",
+      "name": "Parse Request",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [450, 300]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict"
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.action }}",
+                    "rightValue": "verify",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "verify"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict"
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.action }}",
+                    "rightValue": "cibil_check",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "cibil"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict"
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.action }}",
+                    "rightValue": "sanction",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "sanction"
+            }
+          ]
+        },
+        "options": {
+          "fallbackOutput": "extra"
+        }
+      },
+      "id": "route-action",
+      "name": "Route by Action",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3,
+      "position": [650, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "// KYC Verification Logic\nconst data = $input.first().json;\nconst payload = data.payload || {};\nconst requestId = data.request_id;\n\n// Get submitted documents\nconst submittedDocs = payload.documents || [];\n\n// For fast-track loans, only income_proof is required\nconst income = parseFloat(payload.monthly_income) || 0;\nconst loanAmount = parseFloat(payload.loan_amount) || 0;\nconst isFastTrack = income > 0 && loanAmount > 0 && loanAmount <= (income * 0.10);\n\nconst requiredDocs = isFastTrack \n  ? ['income_proof'] \n  : ['pan_card', 'aadhar_card', 'income_proof', 'bank_statement'];\n\nconst missingDocs = requiredDocs.filter(doc => !submittedDocs.includes(doc));\n\nlet verificationStatus = 'pending';\nlet verificationDetails = {};\n\nif (missingDocs.length > 0) {\n  verificationStatus = 'documents_required';\n  verificationDetails = {\n    missing_documents: missingDocs,\n    message: 'Please upload the required documents',\n    fast_track: isFastTrack\n  };\n} else {\n  // All required documents submitted - auto-verify for PoC\n  verificationStatus = 'verified';\n  verificationDetails = {\n    pan_verified: true,\n    aadhar_verified: true,\n    income_verified: true,\n    fraud_check: 'passed',\n    fast_track: isFastTrack\n  };\n}\n\nreturn [{\n  json: {\n    request_id: requestId,\n    step: 'verification',\n    status: verificationStatus,\n    details: verificationDetails,\n    timestamp: new Date().toISOString(),\n    payload: payload\n  }\n}];"
+      },
+      "id": "kyc-verification",
+      "name": "KYC Verification",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [900, 100]
+    },
+    {
+      "parameters": {
+        "jsCode": "// CIBIL Score Check (Simulated)\nconst data = $input.first().json;\nconst payload = data.payload || {};\nconst requestId = data.request_id;\n\n// Get income and calculate simulated CIBIL score\nconst income = parseFloat(payload.monthly_income) || 50000;\nconst loanAmount = parseFloat(payload.loan_amount) || 100000;\nconst employmentType = payload.employment_type || 'salaried';\n\n// Calculate simulated CIBIL score (300-900 range)\nlet baseScore = 700;\n\n// Income factor\nif (income > 100000) baseScore += 50;\nelse if (income > 50000) baseScore += 30;\nelse if (income > 25000) baseScore += 10;\n\n// Employment type factor\nif (employmentType === 'salaried') baseScore += 30;\nelse if (employmentType === 'business') baseScore += 10;\n\n// Add some randomness\nconst randomFactor = Math.floor(Math.random() * 30) - 15;\nconst cibilScore = Math.max(550, Math.min(900, baseScore + randomFactor));\n\nlet creditStatus = 'fair';\nlet eligible = true;\nlet maxLoanAmount = income * 48;\nlet interestRate = 12.0;\n\nif (cibilScore >= 750) {\n  creditStatus = 'excellent';\n  maxLoanAmount = income * 60;\n  interestRate = 10.5;\n} else if (cibilScore >= 700) {\n  creditStatus = 'good';\n  maxLoanAmount = income * 48;\n  interestRate = 12.0;\n} else if (cibilScore >= 650) {\n  creditStatus = 'fair';\n  maxLoanAmount = income * 36;\n  interestRate = 14.0;\n} else {\n  creditStatus = 'below_average';\n  eligible = loanAmount <= income * 12;\n  maxLoanAmount = income * 12;\n  interestRate = 18.0;\n}\n\n// Check if requested amount is within limit\nif (loanAmount > maxLoanAmount) {\n  eligible = false;\n}\n\nreturn [{\n  json: {\n    request_id: requestId,\n    step: 'cibil_check',\n    cibil_score: cibilScore,\n    credit_status: creditStatus,\n    eligible: eligible,\n    max_loan_amount: maxLoanAmount,\n    interest_rate: interestRate,\n    requested_amount: loanAmount,\n    timestamp: new Date().toISOString(),\n    payload: payload\n  }\n}];"
+      },
+      "id": "cibil-check",
+      "name": "CIBIL Score Check",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [900, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Generate Sanction Letter for Approved Loans\nconst data = $input.first().json;\nconst payload = data.payload || {};\nconst requestId = data.request_id;\n\nconst loanAmount = parseFloat(payload.loan_amount) || 500000;\nconst income = parseFloat(payload.monthly_income) || 50000;\nconst name = payload.name || 'Customer';\nconst email = payload.email || '';\n\n// Check fast-track eligibility\nconst isFastTrack = income > 0 && loanAmount > 0 && loanAmount <= (income * 0.10);\n\n// Simulate CIBIL for sanction\nlet cibilScore = 750;\nif (income > 100000) cibilScore = 800;\nelse if (income > 50000) cibilScore = 750;\nelse cibilScore = 700;\n\n// Calculate loan terms\nconst interestRate = isFastTrack ? 10.0 : 12.0;\nconst tenure = parseInt(payload.loan_tenure) || 36;\nconst monthlyRate = interestRate / 12 / 100;\nconst emi = Math.round((loanAmount * monthlyRate * Math.pow(1 + monthlyRate, tenure)) / (Math.pow(1 + monthlyRate, tenure) - 1));\nconst totalPayable = emi * tenure;\nconst totalInterest = totalPayable - loanAmount;\n\nconst sanctionDate = new Date().toISOString().split('T')[0];\n\nconst sanctionLetter = `LOAN SANCTION LETTER\\n\\nDate: ${sanctionDate}\\nReference: ${requestId}\\n${isFastTrack ? '\\n*** FAST-TRACK APPROVAL ***\\n' : ''}\\nDear ${name},\\n\\nYour loan application has been APPROVED.\\n\\nLoan Amount: Rs.${loanAmount.toLocaleString('en-IN')}\\nInterest Rate: ${interestRate}% p.a.\\nTenure: ${tenure} months\\nMonthly EMI: Rs.${emi.toLocaleString('en-IN')}\\n\\nThank you for choosing our services.`;\n\nreturn [{\n  json: {\n    success: true,\n    request_id: requestId,\n    status: 'approved',\n    step: 'sanction',\n    result: {\n      sanction_letter: sanctionLetter,\n      loan_details: {\n        amount: loanAmount,\n        interest_rate: interestRate,\n        tenure: tenure,\n        emi: emi,\n        total_payable: totalPayable,\n        total_interest: totalInterest\n      },\n      cibil_score: cibilScore,\n      credit_status: 'excellent',\n      fast_track: isFastTrack,\n      applicant: {\n        name: name,\n        email: email\n      }\n    },\n    timestamp: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "generate-sanction",
+      "name": "Generate Sanction",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [900, 500]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Full Process - Run all steps sequentially\nconst data = $input.first().json;\nconst payload = data.payload || {};\nconst requestId = data.request_id;\n\nconst income = parseFloat(payload.monthly_income) || 50000;\nconst loanAmount = parseFloat(payload.loan_amount) || 100000;\nconst name = payload.name || 'Customer';\nconst email = payload.email || '';\n\n// Check fast-track eligibility\nconst isFastTrack = income > 0 && loanAmount > 0 && loanAmount <= (income * 0.10);\n\n// Step 1: Verification (auto-pass for PoC)\nconst verificationStatus = 'verified';\n\n// Step 2: CIBIL Score\nlet cibilScore = 750;\nif (income > 100000) cibilScore = 800;\nelse if (income > 50000) cibilScore = 750;\nelse cibilScore = 700;\n\n// Step 3: Calculate loan terms\nconst interestRate = isFastTrack ? 10.0 : 12.0;\nconst tenure = parseInt(payload.loan_tenure) || 36;\nconst monthlyRate = interestRate / 12 / 100;\nconst emi = Math.round((loanAmount * monthlyRate * Math.pow(1 + monthlyRate, tenure)) / (Math.pow(1 + monthlyRate, tenure) - 1));\n\nreturn [{\n  json: {\n    success: true,\n    request_id: requestId,\n    status: 'approved',\n    step: 'complete',\n    result: {\n      verification: { status: verificationStatus },\n      cibil_score: cibilScore,\n      credit_status: 'good',\n      fast_track: isFastTrack,\n      loan_details: {\n        amount: loanAmount,\n        interest_rate: interestRate,\n        tenure: tenure,\n        emi: emi\n      },\n      applicant: { name: name, email: email }\n    },\n    timestamp: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "full-process",
+      "name": "Full Process",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [900, 700]
+    }
+  ],
+  "connections": {
+    "Loan Request Webhook": {
+      "main": [
+        [
+          {
+            "node": "Parse Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Request": {
+      "main": [
+        [
+          {
+            "node": "Route by Action",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route by Action": {
+      "main": [
+        [
+          {
+            "node": "KYC Verification",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "CIBIL Score Check",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Generate Sanction",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Full Process",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "tags": ["loan", "agentic", "workflow"],
+  "pinData": {}
+}

@@ -1,0 +1,59 @@
+services:
+  flask-app:
+    build: .
+    container_name: agentic_flask
+    env_file:
+      - .env
+    environment:
+      - SKIP_SSL=${SKIP_SSL}
+      - PORT=${PORT}
+      - OLLAMA_URL=${OLLAMA_URL}
+      - OLLAMA_API_KEY=${OLLAMA_API_KEY}
+      - N8N_WEBHOOK_SECRET=${N8N_WEBHOOK_SECRET}
+      - JWT_SECRET=${JWT_SECRET}
+      - VERIFY_TLS=${VERIFY_TLS}
+    ports:
+      - '5678:5678'
+    depends_on:
+      - nginx
+      - n8n
+    volumes:
+      - ./letters:/app/letters
+      - ./conversations.db:/app/conversations.db
+      - ./audit.log:/app/audit.log
+
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: agentic_n8n
+    env_file:
+      - .env
+    environment:
+      - N8N_BASIC_AUTH_ACTIVE=${N8N_BASIC_AUTH_ACTIVE}
+      - N8N_BASIC_AUTH_USER=${N8N_BASIC_AUTH_USER}
+      - N8N_BASIC_AUTH_PASSWORD=${N8N_BASIC_AUTH_PASSWORD}
+      - WEBHOOK_URL=${WEBHOOK_URL}
+      - N8N_WEBHOOK_SECRET=${N8N_WEBHOOK_SECRET}
+      - N8N_API_KEY=${N8N_API_KEY}
+    expose:
+      - '5678'
+    ports:
+      - '5679:5678'
+
+  ollama:
+    build: ./docker/ollama_stub
+    container_name: agentic_ollama
+    expose:
+      - '5000'
+
+  nginx:
+    build: ./docker/nginx
+    container_name: agentic_nginx
+    ports:
+      - '6333:6333'
+    volumes:
+      - ./scripts/cert.pem:/etc/nginx/certs/cert.pem:ro
+      - ./scripts/key.pem:/etc/nginx/certs/key.pem:ro
+    depends_on:
+      - ollama
+      - n8n
+

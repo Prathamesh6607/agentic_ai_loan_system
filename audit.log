@@ -1,0 +1,389 @@
+{"ts":"2025-12-16 11:14:33,985","level":"INFO","msg":{"type": "application_created", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147"}}
+{"ts":"2025-12-16 11:14:33,985","level":"INFO","msg":{"type": "chat_received", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "greeting"}}
+{"ts":"2025-12-16 11:14:33,985","level":"INFO","msg":{"type": "openai_skipped", "reason": "no_api_key"}}
+{"ts":"2025-12-16 11:14:41,351","level":"INFO","msg":{"type": "ollama_error", "error": "HTTPSConnectionPool(host='nginx', port=6333): Max retries exceeded with url: /v1/generate/api/generate (Caused by NameResolutionError(\"HTTPSConnection(host='nginx', port=6333): Failed to resolve 'nginx' ([Errno 11001] getaddrinfo failed)\"))"}}
+{"ts":"2025-12-16 11:14:41,352","level":"INFO","msg":{"type": "chat_response", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "collect_name", "action": "none"}}
+{"ts":"2025-12-16 11:14:41,355","level":"INFO","msg":{"type": "chat", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "collect_name"}}
+{"ts":"2025-12-16 11:14:55,777","level":"INFO","msg":{"type": "chat_received", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "collect_name"}}
+{"ts":"2025-12-16 11:14:55,777","level":"INFO","msg":{"type": "openai_skipped", "reason": "no_api_key"}}
+{"ts":"2025-12-16 11:15:03,014","level":"INFO","msg":{"type": "ollama_error", "error": "HTTPSConnectionPool(host='nginx', port=6333): Max retries exceeded with url: /v1/generate/api/generate (Caused by NameResolutionError(\"HTTPSConnection(host='nginx', port=6333): Failed to resolve 'nginx' ([Errno 11001] getaddrinfo failed)\"))"}}
+{"ts":"2025-12-16 11:15:03,014","level":"INFO","msg":{"type": "chat_response", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "collect_name", "action": "none"}}
+{"ts":"2025-12-16 11:15:03,014","level":"INFO","msg":{"type": "chat", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "collect_name"}}
+{"ts":"2025-12-16 11:15:31,697","level":"INFO","msg":{"type": "chat_received", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "collect_name"}}
+{"ts":"2025-12-16 11:15:31,698","level":"INFO","msg":{"type": "openai_skipped", "reason": "no_api_key"}}
+{"ts":"2025-12-16 11:15:38,937","level":"INFO","msg":{"type": "ollama_error", "error": "HTTPSConnectionPool(host='nginx', port=6333): Max retries exceeded with url: /v1/generate/api/generate (Caused by NameResolutionError(\"HTTPSConnection(host='nginx', port=6333): Failed to resolve 'nginx' ([Errno 11001] getaddrinfo failed)\"))"}}
+{"ts":"2025-12-16 11:15:38,937","level":"INFO","msg":{"type": "chat_response", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "collect_name", "action": "none"}}
+{"ts":"2025-12-16 11:15:38,939","level":"INFO","msg":{"type": "chat", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "collect_name"}}
+{"ts":"2025-12-16 11:15:48,377","level":"INFO","msg":{"type": "chat_received", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "collect_name"}}
+{"ts":"2025-12-16 11:15:48,377","level":"INFO","msg":{"type": "openai_skipped", "reason": "no_api_key"}}
+{"ts":"2025-12-16 11:15:51,064","level":"INFO","msg":{"type": "ollama_error", "error": "HTTPSConnectionPool(host='nginx', port=6333): Max retries exceeded with url: /v1/generate/api/generate (Caused by NameResolutionError(\"HTTPSConnection(host='nginx', port=6333): Failed to resolve 'nginx' ([Errno 11001] getaddrinfo failed)\"))"}}
+{"ts":"2025-12-16 11:15:51,064","level":"INFO","msg":{"type": "chat_response", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "collect_name", "action": "none"}}
+{"ts":"2025-12-16 11:15:51,067","level":"INFO","msg":{"type": "chat", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "collect_name"}}
+{"ts":"2025-12-16 11:16:16,807","level":"INFO","msg":{"type": "chat_received", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "collect_name"}}
+{"ts":"2025-12-16 11:16:16,807","level":"INFO","msg":{"type": "openai_skipped", "reason": "no_api_key"}}
+{"ts":"2025-12-16 11:16:24,071","level":"INFO","msg":{"type": "ollama_error", "error": "HTTPSConnectionPool(host='nginx', port=6333): Max retries exceeded with url: /v1/generate/api/generate (Caused by NameResolutionError(\"HTTPSConnection(host='nginx', port=6333): Failed to resolve 'nginx' ([Errno 11001] getaddrinfo failed)\"))"}}
+{"ts":"2025-12-16 11:16:24,071","level":"INFO","msg":{"type": "chat_response", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "collect_name", "action": "none"}}
+{"ts":"2025-12-16 11:16:24,071","level":"INFO","msg":{"type": "chat", "session_id": "0a1d242e-9161-425b-86cf-8cbb78b75147", "stage": "collect_name"}}
+{"ts":"2025-12-16 11:22:40,340","level":"INFO","msg":{"type": "application_created", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:22:40,340","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "greeting"}}
+{"ts":"2025-12-16 11:22:40,340","level":"INFO","msg":{"type": "data_extracted", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "name", "value": "Yes"}}
+{"ts":"2025-12-16 11:22:40,346","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collect_details"}}
+{"ts":"2025-12-16 11:22:44,363","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collect_details"}}
+{"ts":"2025-12-16 11:22:44,363","level":"INFO","msg":{"type": "data_extracted", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "loan_purpose", "value": "20000"}}
+{"ts":"2025-12-16 11:22:44,366","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collect_details"}}
+{"ts":"2025-12-16 11:24:52,000","level":"INFO","msg":{"type": "application_created", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:24:52,000","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "greeting"}}
+{"ts":"2025-12-16 11:24:52,007","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collect_details"}}
+{"ts":"2025-12-16 11:24:56,677","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collect_details"}}
+{"ts":"2025-12-16 11:24:56,680","level":"INFO","msg":{"type": "data_extracted", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "name", "value": "Prathamesh Pendakr"}}
+{"ts":"2025-12-16 11:24:56,680","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collect_details"}}
+{"ts":"2025-12-16 11:25:00,316","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collect_details"}}
+{"ts":"2025-12-16 11:25:00,320","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collect_details"}}
+{"ts":"2025-12-16 11:25:07,170","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collect_details"}}
+{"ts":"2025-12-16 11:25:07,170","level":"INFO","msg":{"type": "data_extracted", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "loan_purpose", "value": "car"}}
+{"ts":"2025-12-16 11:25:07,174","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collect_details"}}
+{"ts":"2025-12-16 11:33:50,743","level":"INFO","msg":{"type": "application_created", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:33:50,747","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "greeting"}}
+{"ts":"2025-12-16 11:33:50,747","level":"INFO","msg":{"type": "openai_error", "reason": "no_api_key"}}
+{"ts":"2025-12-16 11:33:50,747","level":"INFO","msg":{"type": "chatgpt_error", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "error": "OPENAI_API_KEY environment variable is not set. Please set it to use ChatGPT."}}
+{"ts":"2025-12-16 11:33:50,750","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:35:41,487","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:35:41,487","level":"INFO","msg":{"type": "openai_error", "reason": "no_api_key"}}
+{"ts":"2025-12-16 11:35:41,488","level":"INFO","msg":{"type": "chatgpt_error", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "error": "OPENAI_API_KEY environment variable is not set. Please set it to use ChatGPT."}}
+{"ts":"2025-12-16 11:35:41,491","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:36:11,618","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:36:11,618","level":"INFO","msg":{"type": "openai_error", "reason": "no_api_key"}}
+{"ts":"2025-12-16 11:36:11,618","level":"INFO","msg":{"type": "chatgpt_error", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "error": "OPENAI_API_KEY environment variable is not set. Please set it to use ChatGPT."}}
+{"ts":"2025-12-16 11:36:11,622","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:37:00,372","level":"INFO","msg":{"type": "application_created", "session_id": "8d14c205-4384-436f-8a78-1cadce2698ad"}}
+{"ts":"2025-12-16 11:37:00,372","level":"INFO","msg":{"type": "chat_received", "session_id": "8d14c205-4384-436f-8a78-1cadce2698ad", "stage": "greeting"}}
+{"ts":"2025-12-16 11:37:01,598","level":"INFO","msg":{"type": "call_openai", "model": "gpt-3.5-turbo", "status_code": 429}}
+{"ts":"2025-12-16 11:37:01,602","level":"INFO","msg":{"type": "chatgpt_error", "session_id": "8d14c205-4384-436f-8a78-1cadce2698ad", "error": "You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors."}}
+{"ts":"2025-12-16 11:37:01,607","level":"INFO","msg":{"type": "chat", "session_id": "8d14c205-4384-436f-8a78-1cadce2698ad", "stage": "collecting"}}
+{"ts":"2025-12-16 11:38:40,986","level":"INFO","msg":{"type": "application_created", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:38:40,986","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "greeting"}}
+{"ts":"2025-12-16 11:38:41,849","level":"INFO","msg":{"type": "call_openai", "model": "gpt-3.5-turbo", "status_code": 429}}
+{"ts":"2025-12-16 11:38:41,849","level":"INFO","msg":{"type": "chatgpt_error", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "error": "You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors."}}
+{"ts":"2025-12-16 11:38:41,856","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:45:56,733","level":"INFO","msg":{"type": "application_created", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:45:56,733","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "greeting"}}
+{"ts":"2025-12-16 11:45:56,733","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:46:02,690","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:46:02,691","level":"INFO","msg":{"type": "data_collected", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "name"}}
+{"ts":"2025-12-16 11:46:02,696","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:46:11,999","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:46:11,999","level":"INFO","msg":{"type": "data_collected", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "email"}}
+{"ts":"2025-12-16 11:46:12,009","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:46:16,022","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:46:16,023","level":"INFO","msg":{"type": "data_collected", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "phone"}}
+{"ts":"2025-12-16 11:46:16,028","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:46:22,305","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:46:22,305","level":"INFO","msg":{"type": "data_collected", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "monthly_income"}}
+{"ts":"2025-12-16 11:46:22,311","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:46:26,910","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:46:26,911","level":"INFO","msg":{"type": "data_collected", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "employment_type"}}
+{"ts":"2025-12-16 11:46:26,914","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:46:32,735","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:46:32,735","level":"INFO","msg":{"type": "data_collected", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "loan_amount"}}
+{"ts":"2025-12-16 11:46:32,739","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:46:38,192","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:46:38,192","level":"INFO","msg":{"type": "data_collected", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "loan_purpose"}}
+{"ts":"2025-12-16 11:46:38,196","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "documents"}}
+{"ts":"2025-12-16 11:46:39,659","level":"INFO","msg":{"type": "document_added", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "pan_card"}}
+{"ts":"2025-12-16 11:46:39,660","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "pan_card"}}
+{"ts":"2025-12-16 11:46:43,886","level":"INFO","msg":{"type": "document_added", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "aadhar_card"}}
+{"ts":"2025-12-16 11:46:43,886","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "aadhar_card"}}
+{"ts":"2025-12-16 11:46:44,543","level":"INFO","msg":{"type": "document_added", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "income_proof"}}
+{"ts":"2025-12-16 11:46:44,543","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "income_proof"}}
+{"ts":"2025-12-16 11:46:45,190","level":"INFO","msg":{"type": "document_added", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "bank_statement"}}
+{"ts":"2025-12-16 11:46:45,190","level":"INFO","msg":{"type": "all_documents_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:46:45,190","level":"INFO","msg":{"type": "workflow_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "request_id": "fd1e2f61-f7ed-4778-92b4-e0387e533610"}}
+{"ts":"2025-12-16 11:46:45,190","level":"INFO","msg":{"type": "verification_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:46:46,199","level":"INFO","msg":{"type": "all_documents_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:46:46,199","level":"INFO","msg":{"type": "workflow_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "request_id": "fd1e2f61-f7ed-4778-92b4-e0387e533610"}}
+{"ts":"2025-12-16 11:46:46,200","level":"INFO","msg":{"type": "verification_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:46:46,936","level":"INFO","msg":{"type": "all_documents_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:46:46,938","level":"INFO","msg":{"type": "workflow_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "request_id": "fd1e2f61-f7ed-4778-92b4-e0387e533610"}}
+{"ts":"2025-12-16 11:46:46,938","level":"INFO","msg":{"type": "verification_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:46:47,102","level":"INFO","msg":{"type": "all_documents_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:46:47,102","level":"INFO","msg":{"type": "workflow_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "request_id": "fd1e2f61-f7ed-4778-92b4-e0387e533610"}}
+{"ts":"2025-12-16 11:46:47,102","level":"INFO","msg":{"type": "verification_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:46:47,322","level":"INFO","msg":{"type": "all_documents_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:46:47,322","level":"INFO","msg":{"type": "workflow_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "request_id": "fd1e2f61-f7ed-4778-92b4-e0387e533610"}}
+{"ts":"2025-12-16 11:46:47,322","level":"INFO","msg":{"type": "verification_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:46:48,892","level":"INFO","msg":{"type": "all_documents_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:46:48,895","level":"INFO","msg":{"type": "workflow_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "request_id": "fd1e2f61-f7ed-4778-92b4-e0387e533610"}}
+{"ts":"2025-12-16 11:46:48,895","level":"INFO","msg":{"type": "verification_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:47:06,245","level":"INFO","msg":{"type": "n8n_error", "action": "verify", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}}
+{"ts":"2025-12-16 11:47:06,245","level":"INFO","msg":{"type": "verification_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": "verified"}}
+{"ts":"2025-12-16 11:47:06,245","level":"INFO","msg":{"type": "cibil_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:47:07,229","level":"INFO","msg":{"type": "n8n_error", "action": "verify", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}}
+{"ts":"2025-12-16 11:47:07,229","level":"INFO","msg":{"type": "verification_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": "verified"}}
+{"ts":"2025-12-16 11:47:07,229","level":"INFO","msg":{"type": "cibil_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:47:07,979","level":"INFO","msg":{"type": "n8n_error", "action": "verify", "error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"}}
+{"ts":"2025-12-16 11:47:07,979","level":"INFO","msg":{"type": "verification_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": "verified"}}
+{"ts":"2025-12-16 11:47:07,980","level":"INFO","msg":{"type": "cibil_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:47:08,142","level":"INFO","msg":{"type": "n8n_error", "action": "verify", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}}
+{"ts":"2025-12-16 11:47:08,142","level":"INFO","msg":{"type": "verification_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": "verified"}}
+{"ts":"2025-12-16 11:47:08,142","level":"INFO","msg":{"type": "cibil_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:47:08,359","level":"INFO","msg":{"type": "n8n_error", "action": "verify", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}}
+{"ts":"2025-12-16 11:47:08,359","level":"INFO","msg":{"type": "verification_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": "verified"}}
+{"ts":"2025-12-16 11:47:08,359","level":"INFO","msg":{"type": "cibil_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:47:09,926","level":"INFO","msg":{"type": "n8n_error", "action": "verify", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}}
+{"ts":"2025-12-16 11:47:09,926","level":"INFO","msg":{"type": "verification_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": "verified"}}
+{"ts":"2025-12-16 11:47:09,926","level":"INFO","msg":{"type": "cibil_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:47:22,030","level":"INFO","msg":{"type": "application_created", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:47:22,031","level":"INFO","msg":{"type": "document_added", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "bank_statement"}}
+{"ts":"2025-12-16 11:47:22,031","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "bank_statement"}}
+{"ts":"2025-12-16 11:47:34,014","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "bank_statement"}}
+{"ts":"2025-12-16 11:47:34,812","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "bank_statement"}}
+{"ts":"2025-12-16 11:54:11,322","level":"INFO","msg":{"type": "application_created", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:54:11,322","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "greeting"}}
+{"ts":"2025-12-16 11:54:11,326","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:54:21,192","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:54:21,193","level":"INFO","msg":{"type": "data_collected", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "name"}}
+{"ts":"2025-12-16 11:54:21,196","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:54:33,748","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:54:33,748","level":"INFO","msg":{"type": "data_collected", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "email"}}
+{"ts":"2025-12-16 11:54:33,752","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:54:38,738","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:54:38,738","level":"INFO","msg":{"type": "data_collected", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "phone"}}
+{"ts":"2025-12-16 11:54:38,743","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:54:42,562","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:54:42,565","level":"INFO","msg":{"type": "data_collected", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "monthly_income"}}
+{"ts":"2025-12-16 11:54:42,565","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:54:48,104","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:54:48,108","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:54:56,903","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:54:56,903","level":"INFO","msg":{"type": "data_collected", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "employment_type"}}
+{"ts":"2025-12-16 11:54:56,905","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:55:02,856","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:55:02,856","level":"INFO","msg":{"type": "data_collected", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "loan_amount"}}
+{"ts":"2025-12-16 11:55:02,858","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:55:07,271","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "collecting"}}
+{"ts":"2025-12-16 11:55:07,271","level":"INFO","msg":{"type": "data_collected", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "field": "loan_purpose"}}
+{"ts":"2025-12-16 11:55:07,275","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "documents"}}
+{"ts":"2025-12-16 11:55:13,928","level":"INFO","msg":{"type": "document_added", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "bank_statement"}}
+{"ts":"2025-12-16 11:55:13,929","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "bank_statement"}}
+{"ts":"2025-12-16 11:55:14,332","level":"INFO","msg":{"type": "document_added", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "income_proof"}}
+{"ts":"2025-12-16 11:55:14,332","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "income_proof"}}
+{"ts":"2025-12-16 11:55:14,692","level":"INFO","msg":{"type": "document_added", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "aadhar_card"}}
+{"ts":"2025-12-16 11:55:14,692","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "aadhar_card"}}
+{"ts":"2025-12-16 11:55:15,052","level":"INFO","msg":{"type": "document_added", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "pan_card"}}
+{"ts":"2025-12-16 11:55:15,052","level":"INFO","msg":{"type": "all_documents_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "fast_track": false}}
+{"ts":"2025-12-16 11:55:15,052","level":"INFO","msg":{"type": "workflow_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "request_id": "8c54fcc8-5ce7-466f-a2a1-3a13f49aa705"}}
+{"ts":"2025-12-16 11:55:15,052","level":"INFO","msg":{"type": "verification_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:55:15,899","level":"INFO","msg":{"type": "all_documents_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "fast_track": false}}
+{"ts":"2025-12-16 11:55:15,899","level":"INFO","msg":{"type": "workflow_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "request_id": "8c54fcc8-5ce7-466f-a2a1-3a13f49aa705"}}
+{"ts":"2025-12-16 11:55:15,899","level":"INFO","msg":{"type": "verification_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:55:20,819","level":"INFO","msg":{"type": "all_documents_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "fast_track": false}}
+{"ts":"2025-12-16 11:55:20,819","level":"INFO","msg":{"type": "workflow_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "request_id": "8c54fcc8-5ce7-466f-a2a1-3a13f49aa705"}}
+{"ts":"2025-12-16 11:55:20,819","level":"INFO","msg":{"type": "verification_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:55:21,547","level":"INFO","msg":{"type": "all_documents_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "fast_track": false}}
+{"ts":"2025-12-16 11:55:21,547","level":"INFO","msg":{"type": "workflow_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "request_id": "8c54fcc8-5ce7-466f-a2a1-3a13f49aa705"}}
+{"ts":"2025-12-16 11:55:21,548","level":"INFO","msg":{"type": "verification_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:55:21,732","level":"INFO","msg":{"type": "all_documents_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "fast_track": false}}
+{"ts":"2025-12-16 11:55:21,732","level":"INFO","msg":{"type": "workflow_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "request_id": "8c54fcc8-5ce7-466f-a2a1-3a13f49aa705"}}
+{"ts":"2025-12-16 11:55:21,732","level":"INFO","msg":{"type": "verification_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:55:21,899","level":"INFO","msg":{"type": "all_documents_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "fast_track": false}}
+{"ts":"2025-12-16 11:55:21,899","level":"INFO","msg":{"type": "workflow_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "request_id": "8c54fcc8-5ce7-466f-a2a1-3a13f49aa705"}}
+{"ts":"2025-12-16 11:55:21,899","level":"INFO","msg":{"type": "verification_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:55:36,068","level":"INFO","msg":{"type": "n8n_error", "action": "verify", "error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"}}
+{"ts":"2025-12-16 11:55:36,068","level":"INFO","msg":{"type": "verification_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": "verified"}}
+{"ts":"2025-12-16 11:55:36,068","level":"INFO","msg":{"type": "cibil_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:55:36,932","level":"INFO","msg":{"type": "n8n_error", "action": "verify", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}}
+{"ts":"2025-12-16 11:55:36,932","level":"INFO","msg":{"type": "verification_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": "verified"}}
+{"ts":"2025-12-16 11:55:36,932","level":"INFO","msg":{"type": "cibil_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:55:41,840","level":"INFO","msg":{"type": "n8n_error", "action": "verify", "error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"}}
+{"ts":"2025-12-16 11:55:41,840","level":"INFO","msg":{"type": "verification_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": "verified"}}
+{"ts":"2025-12-16 11:55:41,840","level":"INFO","msg":{"type": "cibil_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:55:42,586","level":"INFO","msg":{"type": "n8n_error", "action": "verify", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}}
+{"ts":"2025-12-16 11:55:42,586","level":"INFO","msg":{"type": "verification_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": "verified"}}
+{"ts":"2025-12-16 11:55:42,586","level":"INFO","msg":{"type": "cibil_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:55:42,757","level":"INFO","msg":{"type": "n8n_error", "action": "verify", "error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"}}
+{"ts":"2025-12-16 11:55:42,757","level":"INFO","msg":{"type": "verification_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": "verified"}}
+{"ts":"2025-12-16 11:55:42,757","level":"INFO","msg":{"type": "cibil_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:55:42,913","level":"INFO","msg":{"type": "n8n_error", "action": "verify", "error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"}}
+{"ts":"2025-12-16 11:55:42,913","level":"INFO","msg":{"type": "verification_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": "verified"}}
+{"ts":"2025-12-16 11:55:42,914","level":"INFO","msg":{"type": "cibil_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:55:57,105","level":"INFO","msg":{"type": "n8n_error", "action": "cibil_check", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}}
+{"ts":"2025-12-16 11:55:57,105","level":"INFO","msg":{"type": "cibil_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "score": 720}}
+{"ts":"2025-12-16 11:55:57,105","level":"INFO","msg":{"type": "sanction_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:55:57,969","level":"INFO","msg":{"type": "n8n_error", "action": "cibil_check", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}}
+{"ts":"2025-12-16 11:55:57,969","level":"INFO","msg":{"type": "cibil_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "score": 720}}
+{"ts":"2025-12-16 11:55:57,969","level":"INFO","msg":{"type": "sanction_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:56:02,872","level":"INFO","msg":{"type": "n8n_error", "action": "cibil_check", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}}
+{"ts":"2025-12-16 11:56:02,872","level":"INFO","msg":{"type": "cibil_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "score": 720}}
+{"ts":"2025-12-16 11:56:02,872","level":"INFO","msg":{"type": "sanction_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:56:03,635","level":"INFO","msg":{"type": "n8n_error", "action": "cibil_check", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}}
+{"ts":"2025-12-16 11:56:03,636","level":"INFO","msg":{"type": "cibil_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "score": 720}}
+{"ts":"2025-12-16 11:56:03,636","level":"INFO","msg":{"type": "sanction_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:56:03,796","level":"INFO","msg":{"type": "n8n_error", "action": "cibil_check", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}}
+{"ts":"2025-12-16 11:56:03,796","level":"INFO","msg":{"type": "cibil_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "score": 720}}
+{"ts":"2025-12-16 11:56:03,796","level":"INFO","msg":{"type": "sanction_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:56:03,952","level":"INFO","msg":{"type": "n8n_error", "action": "cibil_check", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}}
+{"ts":"2025-12-16 11:56:03,952","level":"INFO","msg":{"type": "cibil_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "score": 720}}
+{"ts":"2025-12-16 11:56:03,952","level":"INFO","msg":{"type": "sanction_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:56:12,667","level":"INFO","msg":{"type": "application_created", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:56:12,668","level":"INFO","msg":{"type": "document_added", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "pan_card"}}
+{"ts":"2025-12-16 11:56:12,668","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "pan_card"}}
+{"ts":"2025-12-16 11:56:12,670","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "pan_card"}}
+{"ts":"2025-12-16 11:56:12,670","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "pan_card"}}
+{"ts":"2025-12-16 11:56:12,672","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "pan_card"}}
+{"ts":"2025-12-16 11:56:12,676","level":"INFO","msg":{"type": "document_added", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "aadhar_card"}}
+{"ts":"2025-12-16 11:56:12,676","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "aadhar_card"}}
+{"ts":"2025-12-16 11:56:12,678","level":"INFO","msg":{"type": "document_added", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "income_proof"}}
+{"ts":"2025-12-16 11:56:12,679","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "income_proof"}}
+{"ts":"2025-12-16 11:56:12,686","level":"INFO","msg":{"type": "document_added", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "bank_statement"}}
+{"ts":"2025-12-16 11:56:12,686","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "bank_statement"}}
+{"ts":"2025-12-16 11:56:12,686","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "pan_card"}}
+{"ts":"2025-12-16 11:56:12,691","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "pan_card"}}
+{"ts":"2025-12-16 11:56:12,692","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "pan_card"}}
+{"ts":"2025-12-16 11:56:12,695","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "pan_card"}}
+{"ts":"2025-12-16 11:56:12,700","level":"INFO","msg":{"type": "document_upload", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "document": "pan_card"}}
+{"ts":"2025-12-16 11:56:12,702","level":"INFO","msg":{"type": "test_bypass", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:56:12,704","level":"INFO","msg":{"type": "workflow_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "request_id": "4791d5ff-425c-4c00-ae14-8ccbeb6eb9da"}}
+{"ts":"2025-12-16 11:56:12,705","level":"INFO","msg":{"type": "verification_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 11:56:33,757","level":"INFO","msg":{"type": "n8n_error", "action": "verify", "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"}}
+{"ts":"2025-12-16 11:56:33,757","level":"INFO","msg":{"type": "verification_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": "documents_required"}}
+{"ts":"2025-12-16 12:02:22,361","level":"INFO","msg":{"type": "test_bypass", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 12:02:22,361","level":"INFO","msg":{"type": "application_created", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 12:02:22,361","level":"INFO","msg":{"type": "workflow_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "request_id": "16ab86d5-07ed-4042-b9cc-d0748b6479e4"}}
+{"ts":"2025-12-16 12:02:22,361","level":"INFO","msg":{"type": "verification_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 12:02:43,739","level":"INFO","msg":{"type": "call_n8n", "action": "verify", "status_code": 200}}
+{"ts":"2025-12-16 12:02:43,740","level":"INFO","msg":{"type": "verification_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": "verified"}}
+{"ts":"2025-12-16 12:02:43,740","level":"INFO","msg":{"type": "cibil_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 12:03:04,876","level":"INFO","msg":{"type": "call_n8n", "action": "cibil_check", "status_code": 200}}
+{"ts":"2025-12-16 12:03:04,876","level":"INFO","msg":{"type": "cibil_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "score": 747}}
+{"ts":"2025-12-16 12:03:04,876","level":"INFO","msg":{"type": "sanction_started", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76"}}
+{"ts":"2025-12-16 12:03:26,003","level":"INFO","msg":{"type": "call_n8n", "action": "sanction", "status_code": 200}}
+{"ts":"2025-12-16 12:03:26,003","level":"INFO","msg":{"type": "sanction_complete", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "status": null}}
+{"ts":"2025-12-16 12:03:52,302","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "rejected"}}
+{"ts":"2025-12-16 12:03:52,305","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "rejected"}}
+{"ts":"2025-12-16 12:03:57,418","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "rejected"}}
+{"ts":"2025-12-16 12:03:57,421","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "rejected"}}
+{"ts":"2025-12-16 12:04:05,988","level":"INFO","msg":{"type": "chat_received", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "rejected"}}
+{"ts":"2025-12-16 12:04:05,992","level":"INFO","msg":{"type": "chat", "session_id": "b5abfe3a-2caf-487f-9683-4f9b858e6a76", "stage": "rejected"}}
+{"ts":"2025-12-16 12:08:40,425","level":"INFO","msg":{"type": "application_created", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500"}}
+{"ts":"2025-12-16 12:08:40,427","level":"INFO","msg":{"type": "chat_received", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "stage": "greeting"}}
+{"ts":"2025-12-16 12:08:40,430","level":"INFO","msg":{"type": "chat", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "stage": "collecting"}}
+{"ts":"2025-12-16 12:08:59,864","level":"INFO","msg":{"type": "chat_received", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "stage": "collecting"}}
+{"ts":"2025-12-16 12:08:59,866","level":"INFO","msg":{"type": "data_collected", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "field": "name"}}
+{"ts":"2025-12-16 12:08:59,866","level":"INFO","msg":{"type": "chat", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "stage": "collecting"}}
+{"ts":"2025-12-16 12:09:07,037","level":"INFO","msg":{"type": "chat_received", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "stage": "collecting"}}
+{"ts":"2025-12-16 12:09:07,037","level":"INFO","msg":{"type": "data_collected", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "field": "email"}}
+{"ts":"2025-12-16 12:09:07,041","level":"INFO","msg":{"type": "chat", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "stage": "collecting"}}
+{"ts":"2025-12-16 12:09:11,315","level":"INFO","msg":{"type": "chat_received", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "stage": "collecting"}}
+{"ts":"2025-12-16 12:09:11,315","level":"INFO","msg":{"type": "data_collected", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "field": "phone"}}
+{"ts":"2025-12-16 12:09:11,317","level":"INFO","msg":{"type": "chat", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "stage": "collecting"}}
+{"ts":"2025-12-16 12:09:16,155","level":"INFO","msg":{"type": "test_bypass", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500"}}
+{"ts":"2025-12-16 12:09:16,156","level":"INFO","msg":{"type": "workflow_started", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "request_id": "56544a18-0e96-4e74-ab13-86279f1e4b9b"}}
+{"ts":"2025-12-16 12:09:16,156","level":"INFO","msg":{"type": "verification_started", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500"}}
+{"ts":"2025-12-16 12:09:37,288","level":"INFO","msg":{"type": "call_n8n", "action": "verify", "status_code": 200}}
+{"ts":"2025-12-16 12:09:37,288","level":"INFO","msg":{"type": "verification_complete", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "status": "verified"}}
+{"ts":"2025-12-16 12:09:37,288","level":"INFO","msg":{"type": "cibil_started", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500"}}
+{"ts":"2025-12-16 12:09:58,384","level":"INFO","msg":{"type": "call_n8n", "action": "cibil_check", "status_code": 200}}
+{"ts":"2025-12-16 12:09:58,384","level":"INFO","msg":{"type": "cibil_complete", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "score": 749}}
+{"ts":"2025-12-16 12:09:58,384","level":"INFO","msg":{"type": "sanction_started", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500"}}
+{"ts":"2025-12-16 12:10:19,488","level":"INFO","msg":{"type": "call_n8n", "action": "sanction", "status_code": 200}}
+{"ts":"2025-12-16 12:10:19,488","level":"INFO","msg":{"type": "sanction_complete", "session_id": "85ac9411-6546-44b9-a11c-e68ec8cb4500", "status": null}}
+{"ts":"2025-12-16 12:10:33,102","level":"INFO","msg":{"type": "application_created", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:10:33,102","level":"INFO","msg":{"type": "chat_received", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "greeting"}}
+{"ts":"2025-12-16 12:10:33,108","level":"INFO","msg":{"type": "chat", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "collecting"}}
+{"ts":"2025-12-16 12:10:35,604","level":"INFO","msg":{"type": "chat_received", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "collecting"}}
+{"ts":"2025-12-16 12:10:35,604","level":"INFO","msg":{"type": "data_collected", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "field": "name"}}
+{"ts":"2025-12-16 12:10:35,608","level":"INFO","msg":{"type": "chat", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "collecting"}}
+{"ts":"2025-12-16 12:10:42,887","level":"INFO","msg":{"type": "chat_received", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "collecting"}}
+{"ts":"2025-12-16 12:10:42,888","level":"INFO","msg":{"type": "data_collected", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "field": "email"}}
+{"ts":"2025-12-16 12:10:42,891","level":"INFO","msg":{"type": "chat", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "collecting"}}
+{"ts":"2025-12-16 12:10:47,877","level":"INFO","msg":{"type": "chat_received", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "collecting"}}
+{"ts":"2025-12-16 12:10:47,877","level":"INFO","msg":{"type": "data_collected", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "field": "phone"}}
+{"ts":"2025-12-16 12:10:47,881","level":"INFO","msg":{"type": "chat", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "collecting"}}
+{"ts":"2025-12-16 12:10:52,458","level":"INFO","msg":{"type": "chat_received", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "collecting"}}
+{"ts":"2025-12-16 12:10:52,458","level":"INFO","msg":{"type": "data_collected", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "field": "monthly_income"}}
+{"ts":"2025-12-16 12:10:52,463","level":"INFO","msg":{"type": "chat", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "collecting"}}
+{"ts":"2025-12-16 12:11:01,550","level":"INFO","msg":{"type": "chat_received", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "collecting"}}
+{"ts":"2025-12-16 12:11:01,551","level":"INFO","msg":{"type": "data_collected", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "field": "employment_type"}}
+{"ts":"2025-12-16 12:11:01,551","level":"INFO","msg":{"type": "chat", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "collecting"}}
+{"ts":"2025-12-16 12:11:08,295","level":"INFO","msg":{"type": "chat_received", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "collecting"}}
+{"ts":"2025-12-16 12:11:08,295","level":"INFO","msg":{"type": "data_collected", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "field": "loan_amount"}}
+{"ts":"2025-12-16 12:11:08,300","level":"INFO","msg":{"type": "chat", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "collecting"}}
+{"ts":"2025-12-16 12:11:12,548","level":"INFO","msg":{"type": "chat_received", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "collecting"}}
+{"ts":"2025-12-16 12:11:12,548","level":"INFO","msg":{"type": "data_collected", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "field": "loan_purpose"}}
+{"ts":"2025-12-16 12:11:12,554","level":"INFO","msg":{"type": "chat", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "stage": "documents"}}
+{"ts":"2025-12-16 12:11:13,899","level":"INFO","msg":{"type": "document_added", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "document": "income_proof"}}
+{"ts":"2025-12-16 12:11:13,899","level":"INFO","msg":{"type": "all_documents_received", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "fast_track": true}}
+{"ts":"2025-12-16 12:11:13,899","level":"INFO","msg":{"type": "workflow_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "request_id": "110ce263-6d40-40a5-ba03-9858f4b1fb62"}}
+{"ts":"2025-12-16 12:11:13,899","level":"INFO","msg":{"type": "verification_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:15,385","level":"INFO","msg":{"type": "all_documents_received", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "fast_track": true}}
+{"ts":"2025-12-16 12:11:15,388","level":"INFO","msg":{"type": "workflow_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "request_id": "110ce263-6d40-40a5-ba03-9858f4b1fb62"}}
+{"ts":"2025-12-16 12:11:15,388","level":"INFO","msg":{"type": "verification_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:15,602","level":"INFO","msg":{"type": "all_documents_received", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "fast_track": true}}
+{"ts":"2025-12-16 12:11:15,602","level":"INFO","msg":{"type": "workflow_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "request_id": "110ce263-6d40-40a5-ba03-9858f4b1fb62"}}
+{"ts":"2025-12-16 12:11:15,602","level":"INFO","msg":{"type": "verification_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:16,762","level":"INFO","msg":{"type": "all_documents_received", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "fast_track": true}}
+{"ts":"2025-12-16 12:11:16,762","level":"INFO","msg":{"type": "workflow_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "request_id": "110ce263-6d40-40a5-ba03-9858f4b1fb62"}}
+{"ts":"2025-12-16 12:11:16,762","level":"INFO","msg":{"type": "verification_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:17,336","level":"INFO","msg":{"type": "all_documents_received", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "fast_track": true}}
+{"ts":"2025-12-16 12:11:17,336","level":"INFO","msg":{"type": "workflow_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "request_id": "110ce263-6d40-40a5-ba03-9858f4b1fb62"}}
+{"ts":"2025-12-16 12:11:17,336","level":"INFO","msg":{"type": "verification_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:17,508","level":"INFO","msg":{"type": "all_documents_received", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "fast_track": true}}
+{"ts":"2025-12-16 12:11:17,508","level":"INFO","msg":{"type": "workflow_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "request_id": "110ce263-6d40-40a5-ba03-9858f4b1fb62"}}
+{"ts":"2025-12-16 12:11:17,508","level":"INFO","msg":{"type": "verification_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:34,978","level":"INFO","msg":{"type": "call_n8n", "action": "verify", "status_code": 200}}
+{"ts":"2025-12-16 12:11:34,978","level":"INFO","msg":{"type": "verification_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "status": "verified"}}
+{"ts":"2025-12-16 12:11:34,978","level":"INFO","msg":{"type": "cibil_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:36,489","level":"INFO","msg":{"type": "call_n8n", "action": "verify", "status_code": 200}}
+{"ts":"2025-12-16 12:11:36,489","level":"INFO","msg":{"type": "verification_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "status": "verified"}}
+{"ts":"2025-12-16 12:11:36,490","level":"INFO","msg":{"type": "cibil_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:36,689","level":"INFO","msg":{"type": "call_n8n", "action": "verify", "status_code": 200}}
+{"ts":"2025-12-16 12:11:36,690","level":"INFO","msg":{"type": "verification_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "status": "verified"}}
+{"ts":"2025-12-16 12:11:36,690","level":"INFO","msg":{"type": "cibil_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:37,888","level":"INFO","msg":{"type": "call_n8n", "action": "verify", "status_code": 200}}
+{"ts":"2025-12-16 12:11:37,889","level":"INFO","msg":{"type": "verification_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "status": "verified"}}
+{"ts":"2025-12-16 12:11:37,889","level":"INFO","msg":{"type": "cibil_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:38,416","level":"INFO","msg":{"type": "call_n8n", "action": "verify", "status_code": 200}}
+{"ts":"2025-12-16 12:11:38,416","level":"INFO","msg":{"type": "verification_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "status": "verified"}}
+{"ts":"2025-12-16 12:11:38,416","level":"INFO","msg":{"type": "cibil_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:38,608","level":"INFO","msg":{"type": "call_n8n", "action": "verify", "status_code": 200}}
+{"ts":"2025-12-16 12:11:38,610","level":"INFO","msg":{"type": "verification_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "status": "verified"}}
+{"ts":"2025-12-16 12:11:38,610","level":"INFO","msg":{"type": "cibil_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:56,075","level":"INFO","msg":{"type": "call_n8n", "action": "cibil_check", "status_code": 200}}
+{"ts":"2025-12-16 12:11:56,075","level":"INFO","msg":{"type": "cibil_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "score": 776}}
+{"ts":"2025-12-16 12:11:56,075","level":"INFO","msg":{"type": "sanction_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:57,602","level":"INFO","msg":{"type": "call_n8n", "action": "cibil_check", "status_code": 200}}
+{"ts":"2025-12-16 12:11:57,602","level":"INFO","msg":{"type": "cibil_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "score": 794}}
+{"ts":"2025-12-16 12:11:57,602","level":"INFO","msg":{"type": "sanction_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:57,796","level":"INFO","msg":{"type": "call_n8n", "action": "cibil_check", "status_code": 200}}
+{"ts":"2025-12-16 12:11:57,796","level":"INFO","msg":{"type": "cibil_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "score": 793}}
+{"ts":"2025-12-16 12:11:57,796","level":"INFO","msg":{"type": "sanction_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:59,037","level":"INFO","msg":{"type": "call_n8n", "action": "cibil_check", "status_code": 200}}
+{"ts":"2025-12-16 12:11:59,038","level":"INFO","msg":{"type": "cibil_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "score": 794}}
+{"ts":"2025-12-16 12:11:59,038","level":"INFO","msg":{"type": "sanction_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:59,518","level":"INFO","msg":{"type": "call_n8n", "action": "cibil_check", "status_code": 200}}
+{"ts":"2025-12-16 12:11:59,518","level":"INFO","msg":{"type": "cibil_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "score": 765}}
+{"ts":"2025-12-16 12:11:59,518","level":"INFO","msg":{"type": "sanction_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:11:59,684","level":"INFO","msg":{"type": "call_n8n", "action": "cibil_check", "status_code": 200}}
+{"ts":"2025-12-16 12:11:59,684","level":"INFO","msg":{"type": "cibil_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "score": 776}}
+{"ts":"2025-12-16 12:11:59,685","level":"INFO","msg":{"type": "sanction_started", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb"}}
+{"ts":"2025-12-16 12:12:17,177","level":"INFO","msg":{"type": "call_n8n", "action": "sanction", "status_code": 200}}
+{"ts":"2025-12-16 12:12:17,179","level":"INFO","msg":{"type": "sanction_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "status": null}}
+{"ts":"2025-12-16 12:12:17,179","level":"INFO","msg":{"type": "document_upload", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "document": "income_proof"}}
+{"ts":"2025-12-16 12:12:17,186","level":"INFO","msg":{"type": "document_upload", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "document": "income_proof"}}
+{"ts":"2025-12-16 12:12:17,190","level":"INFO","msg":{"type": "document_upload", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "document": "income_proof"}}
+{"ts":"2025-12-16 12:12:17,191","level":"INFO","msg":{"type": "document_upload", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "document": "income_proof"}}
+{"ts":"2025-12-16 12:12:18,703","level":"INFO","msg":{"type": "call_n8n", "action": "sanction", "status_code": 200}}
+{"ts":"2025-12-16 12:12:18,706","level":"INFO","msg":{"type": "sanction_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "status": null}}
+{"ts":"2025-12-16 12:12:18,706","level":"INFO","msg":{"type": "document_upload", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "document": "income_proof"}}
+{"ts":"2025-12-16 12:12:18,883","level":"INFO","msg":{"type": "call_n8n", "action": "sanction", "status_code": 200}}
+{"ts":"2025-12-16 12:12:18,883","level":"INFO","msg":{"type": "sanction_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "status": null}}
+{"ts":"2025-12-16 12:12:18,887","level":"INFO","msg":{"type": "document_upload", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "document": "income_proof"}}
+{"ts":"2025-12-16 12:12:20,132","level":"INFO","msg":{"type": "call_n8n", "action": "sanction", "status_code": 200}}
+{"ts":"2025-12-16 12:12:20,135","level":"INFO","msg":{"type": "sanction_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "status": null}}
+{"ts":"2025-12-16 12:12:20,135","level":"INFO","msg":{"type": "document_upload", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "document": "income_proof"}}
+{"ts":"2025-12-16 12:12:20,636","level":"INFO","msg":{"type": "call_n8n", "action": "sanction", "status_code": 200}}
+{"ts":"2025-12-16 12:12:20,636","level":"INFO","msg":{"type": "sanction_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "status": null}}
+{"ts":"2025-12-16 12:12:20,636","level":"INFO","msg":{"type": "document_upload", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "document": "income_proof"}}
+{"ts":"2025-12-16 12:12:20,816","level":"INFO","msg":{"type": "call_n8n", "action": "sanction", "status_code": 200}}
+{"ts":"2025-12-16 12:12:20,816","level":"INFO","msg":{"type": "sanction_complete", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "status": null}}
+{"ts":"2025-12-16 12:12:20,816","level":"INFO","msg":{"type": "document_upload", "session_id": "3bf15ccb-0073-442a-8f81-a74d2f23cefb", "document": "income_proof"}}
